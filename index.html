@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cờ Caro 100x100 - Neon Dark Mode</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="game-header">
+            <h1>GOMOKU <span class="neon-text">100x100</span></h1>
+        </header>
+
+        <section class="dashboard">
+            <div class="turn-indicator">
+                Lượt đánh: <span id="current-turn" class="player-x">X</span>
+            </div>
+
+            <div class="statistics">
+                <div class="stat-item">Thắng (X): <span id="score-x">0</span></div>
+                <div class="stat-item">Thắng (O): <span id="score-o">0</span></div>
+                <div class="stat-item">Hòa: <span id="score-draw">0</span></div>
+            </div>
+
+            <div class="control-panel">
+                <button id="btn-zoom-in" class="btn icon-btn">Zoom +</button>
+                <button id="btn-zoom-out" class="btn icon-btn">Zoom -</button>
+                <button id="btn-new-game" class="btn primary-btn">Ván Mới</button>
+                <button id="btn-reset-score" class="btn danger-btn">Reset Điểm</button>
+            </div>
+        </section>
+
+        <div id="victory-notification" class="hidden">
+            <h2 id="winner-message">Người chơi X thắng!</h2>
+            <button id="btn-play-again" class="btn primary-btn">Chơi Lại</button>
+        </div>
+
+        <section class="board-container" id="board-wrapper">
+            <canvas id="gomoku-canvas"></canvas>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
